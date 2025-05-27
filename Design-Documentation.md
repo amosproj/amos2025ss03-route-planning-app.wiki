@@ -1,6 +1,6 @@
 # Design Documentation
 ## Summary of the Technology Stack
-### Frontend Application
+### Frontend Stack
 * TypeScript - Strongly typed programming language that builds on JavaScript
 * ReactJS - Frontend library for building user interfaces
 * Tailwind CSS - Utility-first CSS framework for rapid UI development
@@ -8,7 +8,7 @@
 * Tanstack Router - Type-safe routing for React applications
 * Tanstack Query - Data synchronization library for fetching, caching, and updating data
 * Google Maps API - Provides maps visualization and route rendering
-### Backend Application
+### Backend Stack
 * Python - Programming language for the backend logic
 * FastAPI - High-performance web framework for building APIs
 * Google OR-Tools - Optimization library for solving route planning problems
