@@ -1,12 +1,9 @@
-<p align="center">
+<div align="center">
 <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/Deliverables/sprint-01/team-logo.svg" width="400">
-</p
-
-
+<div>Smart Route Planning</div>
+</div>
 
 ***
-
-
 # 🧭 AMOS Project Wiki
 
 Welcome to the **AMOS (Smart Route Planning)** project wiki! This system is designed to optimize routing and scheduling for field service workers, helping organizations reduce travel time, lower costs, and increase operational efficiency.
