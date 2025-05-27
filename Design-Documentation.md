@@ -28,7 +28,7 @@ The backend is built with FastAPI to provide high-performance RESTful endpoints.
 </div>
 
 ## Runtime Scenarios
-### *Scenario 1: Job Optimization with Fixed Scheduling
+### Scenario 1: Job Optimization with Fixed Scheduling
 <div align="center">
 <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/architecture/Scenario%201_%20Job%20Optimization%20with%20Fixed%20Scheduling.jpg" width="700">
 </div>
