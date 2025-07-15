@@ -25,11 +25,40 @@ Once the CSV is uploaded, the system processes and stores the data for use in ro
 
 ---
 
+## Company Config Page
+
+The **Company Config Page** allows users to configure company-specific information that influences route planning and optimization. It includes two main tabs: **Addresses** and **Vehicles**.
+
+### Addresses Tab
+
+In the **Addresses** tab, users can configure global settings for the company:
+
+- Set the **start address** and **finish address** used by the routing engine.
+- Configure the **solver time limit** to control how long the optimizer runs.
+
+<div align="center">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/company-config-page/address.png">
+</div>
+
+### Vehicles Tab
+
+In the **Vehicles** tab, users can add and configure available vehicles (or workers) used for service delivery.
+
+- Set the **number of workers** per vehicle.
+- Define **working time windows** (start and end time).
+- Assign **skills** to vehicles, which can be used for skill-based routing.
+
+<div align="center">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/company-config-page/vehicle.png">
+</div>
+
+---
+
 ## Calendar Page
 
 The **Calendar Page** provides a monthly overview of all appointments and allows you to manage and plan routes efficiently.
 
-### Key Features
+### Features
 
 - View all **appointments** for the selected month.
 - Navigate between months to explore past or upcoming schedules.
