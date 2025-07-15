@@ -6,35 +6,80 @@ Welcome to the **Smart Route Planning**. This guide walks you through how to use
 
 ## Home Page
 
-The **Home Page** is your entry point to the system.
+The **Home Page** is your starting point in the Smart Route Planning system.
 
-### Upload Data
+### Upload Appointment Data
 
-You can upload two types of CSV files:
+You can upload a single **CSV file** containing **appointment data**. This file should include job-related information such as:
+appointment_start,appointment_end,street,zip_code,city,number_of_workers,service_time,skills_needed
+- Start and end address
+- Street, zip code, and city
+- Number of workers required
+- Skills needed
 
-- **Appointment Data** – Includes job information (e.g., location, time window).
-- **Company Info Data** – Contains company locations and configuration details.
+Once the CSV is uploaded, the system processes and stores the data for use in route optimization.
 
 <div align="center">
-<img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/home-page.png">
+<img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/home-page/home.png">
 </div>
-
-**N.B.** Once uploaded, the system will store data.
 
 ---
 
 ## Calendar Page
 
-After uploading your data, you’ll be taken to the **Calendar Page**.
+The **Calendar Page** provides a monthly overview of all appointments and allows you to manage and plan routes efficiently.
 
-### View Jobs and Vehicles
+### Key Features
 
-- Each calendar date displays the number of **appointments** and **available vehicles**.
-- This gives a quick overview of workload distribution.
-- Click on any date to open the **Map View Page** for that day’s appointments.
+- View all **appointments** for the selected month.
+- Navigate between months to explore past or upcoming schedules.
+- See which days already have **optimized routes**.
+- Click on a day to open the **Map View Page** or **Daily Plan View Page**.
+- Click on the **week number** (left side) to open the **Week View**.
+- Toggle **Multiple Selection** (top right) to enable selecting multiple days for batch optimization.
 
 <div align="center">
-<img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/calender-page.png">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/calender-page/calender-selection.png">
+</div>
+
+### Appointment Details Modal
+
+By clicking on the number of appointments on a specific day, a modal appears showing detailed job information for that date.
+
+Features of the modal include:
+
+- A searchable list of appointments
+- Ability to search by address or keyword
+- Display of relevant job metadata
+
+<div align="center">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/calender-page/calender-jobs.png" width="500">
+</div>
+
+---
+
+## Week View & Multi Days View
+
+The **Week View** and **Multi Days View** pages allow users to manage optimization across multiple days at once. These views provide a high-level overview of the optimization status for a range of dates and enable batch operations.
+
+### Features
+
+- View appointment and route status across multiple days.
+- Click **Verify Appointments** to validate all addresses.
+- Click **Start Optimization** to begin optimization for the selected days.
+- Address verification and optimization status are shown for each day:
+  - 🟡"Pending" if no verification or optimization has been initiated.
+  - ❌"Failed" if the address validation or optimization failed.
+  - ✅"Success" if the process completed without errors.
+
+- If address verification fails for a specific day, users can:
+  - Click on that day to open the **Map View Page**.
+  - Uncheck or adjust the problematic addresses before retrying.
+
+- After successful optimization, the **Vehicle Routes Matrix** will be displayed for that day, showing route distribution across available vehicles.
+
+<div align="center">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/week-multidays-view-page/mutiple-days.png">
 </div>
 
 ---
