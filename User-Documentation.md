@@ -52,6 +52,28 @@ In the **Vehicles** tab, users can add and configure available vehicles (or work
   <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/company-config-page/vehicle.png">
 </div>
 
+#### Vehicle: Advanced Configuration
+
+Below are additional configuration options available for each vehicle:
+
+<table align="center">
+  <tr>
+    <td valign="top" style="background-color: white; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+      <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/company-config-page/vehicle-depot.png" alt="Depot Address" />
+    <td valign="top" style="background-color: white; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+      <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/company-config-page/vehicle-cost.png" alt="Vehicle Cost" />
+    </td>
+    <td valign="top">
+      <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/company-config-page/vehicle-break.png" alt="Break Time" />
+    </td>
+  </tr>
+</table>
+
+- **Depot Address**: Set a custom start location per vehicle.
+- **Cost Settings**: Configure cost per kilometer and per hour.
+- **Break Time**: Define earliest and latest break times and break duration.
+
+
 ---
 
 ## Calendar Page
