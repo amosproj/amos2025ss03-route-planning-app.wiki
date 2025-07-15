@@ -86,47 +86,75 @@ The **Week View** and **Multi Days View** pages allow users to manage optimizati
 
 ## Map View Page
 
-This is the core page for route planning and optimization.
+The **Map View Page** is the core interface for planning and visualizing optimized routes for a specific day. It provides a visual and interactive way to manage appointments, fleet availability, and route results.
 
-### Select Appointments
+### Appointments Tab
 
-- A list of appointments appears in the sidebar.
-- You can **select or deselect** specific jobs to include in optimization.
-- **Change Start/Finish Address** – Set custom start and end points for the route.
-- **Set Number of Workers** – Specify how many workers/vehicles will be used.
-
-### Start Optimization
-
-- Click **"Start Optimization"** to begin route generation.
-- The system will calculate the optimal paths for the selected jobs and workers.
+- Displays a list of all appointments scheduled for the selected day.
+- Users can **check or uncheck appointments** to include or exclude them from the optimization process.
+- Useful for fine-tuning which jobs should be considered in the route plan.
 
 <div align="center">
-<img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/map-view-appointment-page.png">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/map-view-page/appointment.png">
 </div>
+
+### Fleet Tab
+
+- Shows the list of available vehicles (or workers) for the selected day.
+- Users can **enable or disable vehicles** by checking or unchecking them in the list.
+- Only the selected vehicles will be used during optimization.
+
+<div align="center">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/map-view-page/fleet.png">
+</div>
+
+### Routes Tab
+
+- After clicking the **Start Optimization** button (at the top), the system calculates optimized routes.
+- Routes are visualized on the map using **distinct colors**—each color represents a route for a different vehicle.
+- The **sidebar shows a list of routes**, and users can **toggle visibility** for each route to show or hide it on the map.
+- Users can **download route data** for individual vehicles or download all routes at once.
+- A **validation report** is also available, providing information about any issues or skipped appointments during optimization.
+
+<div align="center">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/map-view-page/routes.png">
+</div>
+
 
 ---
 
-## Viewing Results
+## Daily Plan Page
 
-Once optimization is complete, the routes are displayed on the map.
+The **Daily Plan Page** provides a detailed breakdown of the route plans for a specific day. It gives users a structured view of appointments and performance metrics for each vehicle.
 
-### Tab View: Appointments vs Routes
+### Features
 
-Use the tab switcher in the sidebar:
-
-- **Appointments Tab** – View all appointments and selection status.
-- **Routes Tab** – View optimized routes with additional controls.
-
-In the **Routes Tab**:
-
-### Timeline View
-- Each route is shown in a **timeline view**, representing job order and timing.
-- You can **toggle visibility** of any route to show/hide it on the map.
-
-### Download Options
-- Download **individual route data** one by one.
-- Download **all route data** at once in a batch.
+- View all routes planned for the selected day, grouped by vehicle.
+- See key metrics for each route:
+  - Total appointments
+  - Addresses
+  - Travel distance
+  - Service time
+  - Waiting time
+  - Slack time
+- Easily compare workload and timing across vehicles.
+- Click the **Download** button to export the full daily plan.
 
 <div align="center">
-<img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/map-view-routes-page.png">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/daily-plan-page/daily-plan.png">
 </div>
+
+### Validation Report
+
+A **Validation Report** button is available on the page to review any issues detected during optimization.
+
+- Lists all appointments with errors or warnings.
+- Shows details such as:
+  - Missing address data
+  - Infeasible time windows
+  - Unassigned appointments
+
+<div align="center">
+  <img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/screentshots/daily-plan-page/daily-plan-validation-report.png" width="400">
+</div>
+
