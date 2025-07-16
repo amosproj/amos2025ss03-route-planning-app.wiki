@@ -1,4 +1,4 @@
-# User Guide
+# Smart Route Planning - User Guide
 
 Welcome to the **Smart Route Planning**. This guide walks you through how to use the application to upload data, view appointments, and generate optimized service routes.
 
