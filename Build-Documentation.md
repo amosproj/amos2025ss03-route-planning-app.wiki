@@ -1,18 +1,18 @@
 
-## 🛠️ Build Documentation
+## Build Documentation
 
 This project is designed to run seamlessly using **Docker**. Below are instructions for both Docker-based and local builds. Make sure to set up environment variables correctly for both frontend and backend.
 
 ---
 
-### 🐳 Build with Docker (Recommended)
+### Build with Docker (Recommended)
 
-#### ✅ Prerequisites
+#### Prerequisites
 
 * [Docker](https://www.docker.com/)
 * [Docker Compose](https://docs.docker.com/compose/)
 
-#### 📦 Steps
+#### Steps
 
 1. **Clone the Repository**
 
@@ -37,9 +37,12 @@ VITE_GOOGLE_MAPS_API_KEY=your_google_maps_api_key
 
 # backend/.env
 GOOGLE_MAPS_API_KEY=your_google_maps_api_key
+REDIS_HOST=redis
+REDIS_PORT=6379
+REDIS_DB=0
 ```
 
-> 🔐 Replace `your_google_maps_api_key` with your actual Google Maps API key.
+> Replace `your_google_maps_api_key` with your actual Google Maps API key.
 
 3. **Build and Start Containers**
 
@@ -54,9 +57,9 @@ docker-compose up --build
 
 ---
 
-### 💻 Optional: Local Build (Without Docker)
+### Optional: Local Build (Without Docker)
 
-#### 🔧 Frontend
+#### Frontend
 
 ```bash
 cd frontend
@@ -66,7 +69,7 @@ npm run dev
 
 Visit: [http://localhost:3000](http://localhost:3000)
 
-#### ⚙️ Backend
+#### Backend
 
 ```bash
 cd backend
@@ -80,7 +83,7 @@ Visit: [http://localhost:8080](http://localhost:8080)
 
 ---
 
-### 🏗️ Frontend Production Build (Locally)
+### Frontend Production Build (Locally)
 
 ```bash
 cd frontend
