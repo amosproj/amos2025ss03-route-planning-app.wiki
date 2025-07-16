@@ -26,6 +26,10 @@
 └─────────────────┘    │  & Solutions)   │    └─────────────────┘
                        └─────────────────┘
 </code></pre>
+Architecture Diagram:
+<div align="center">
+<img src="https://github.com/amosproj/amos2025ss03-route-planning-app/blob/main/frontend/assets/architecture/Tech%20Stack%20-%20Final.jpg">
+</div>
 <h3>2.2 Design Principles</h3>
 <ul>
 <li><strong>Modularity</strong>: Clear separation of concerns with dedicated modules for optimization, data processing, and API handling</li>
