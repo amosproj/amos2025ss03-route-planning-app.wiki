@@ -1,4 +1,4 @@
-# Build Documentation
+# Smart Route Planning - Build Documentation
 
 This document provides comprehensive instructions for building and running the Route Planning Application. The project supports both containerized deployment using Docker (recommended) and local development setup.
 
